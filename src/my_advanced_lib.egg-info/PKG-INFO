@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: my-advanced-lib
+Version: 0.1.0
+Summary: Advanced Python Library
+Author: Karthik
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+
+# Advanced Python Library
+
+Full featured advanced Python concepts project.
